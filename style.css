@@ -1,0 +1,133 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* Mimicking the bright blue background in the image */
+    background: linear-gradient(135deg, #2d96ff 0%, #1a73e8 100%);
+    color: white;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.logo span {
+    font-size: 0.8rem;
+    font-weight: normal;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.btn-outline {
+    border: 1px solid white;
+    padding: 8px 15px;
+    border-radius: 4px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.hero p a {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Form */
+.signup-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.signup-form input {
+    padding: 15px;
+    width: 250px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background-color: #8cc63f; /* Green color from image */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.subtext {
+    font-size: 0.85rem !important;
+    opacity: 0.7;
+}
+
+/* Bottom Icons */
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 80px;
+    width: 100%;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.icon-item i {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
